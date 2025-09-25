@@ -1,0 +1,21 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: moving-kanban-frontend
+  namespace: moving-kanban
+  labels:
+    app.kubernetes.io/name: moving-kanban
+    app.kubernetes.io/component: frontend
+  annotations:
+    description: "Route for Moving Kanban Board frontend application"
+spec:
+  to:
+    kind: Service
+    name: frontend-service
+    weight: 100
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
+  wildcardPolicy: None

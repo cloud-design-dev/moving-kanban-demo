@@ -1,0 +1,15 @@
+{
+  "name": "moving-kanban",
+  "version": "1.0.0",
+  "description": "Moving Kanban Board App for Veeam Kasten Demo",
+  "scripts": {
+    "dev": "docker-compose up --build",
+    "down": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": ["kanban", "moving", "docker", "postgres", "react"],
+  "author": "Demo App",
+  "license": "MIT"
+}
